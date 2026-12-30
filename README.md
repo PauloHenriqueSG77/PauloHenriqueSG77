@@ -1,6 +1,6 @@
 <div align="center">
 
-![PAULO ツ — Análise de Dados](banner-paulo.svg)
+![Paulo H — Análise de Dados](banner-paulo.svg)
 
 **Análise de Dados em formação | SQL • Power BI • Python • Pandas • Excel avançado • Java**
 
